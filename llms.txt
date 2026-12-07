@@ -2,11 +2,11 @@
 
 > Jensen Innovation makes small, offline-first apps by Klaus Jensen (Denmark): PortalDex, DahliaDex (on Google Play and the App Store) and PeonyDex (on Google Play and the App Store). PortalDex is a collection tracker for toys-to-life collectors on iPhone, Android and Windows.
 
-PortalDex tracks five collections in one app: Skylanders figures, Skylanders cards, amiibo, Disney Infinity and LEGO Dimensions. It works offline with no account, no ads and no tracking, in 12 languages.
+PortalDex tracks five collections in one app: Skylanders figures, Skylanders cards, amiibo, Disney Infinity and LEGO Dimensions. Android identifies figures by NFC (Skylanders, amiibo, Disney Infinity, LEGO Dimensions; free); iPhone has Camera Scan to identify a Skylanders figure from a photo (10 free scans, then an optional one-time purchase). It also has an indicative price guide in 16 currencies, collection value, completion stats and missing list, wishlist, duplicates, separate decks, notes, CSV/PDF export and CSV import. It works offline with no account, no ads and no tracking, in 12 languages.
 
 ## PortalDex
 - [PortalDex app page](https://www.jensen-innovation.com/portaldex/): overview, features and FAQ
-- [Skylanders collection tracker](https://www.jensen-innovation.com/portaldex/skylanders/): Track your Skylanders collection with PortalDex: all six games, 588 catalog entries including variants, traps, vehicles, magic items and creation crystals, with catchphrases, abilities and NFC scanning on Android.
+- [Skylanders collection tracker](https://www.jensen-innovation.com/portaldex/skylanders/): Track your Skylanders collection with PortalDex: all six games, 588 catalog entries including variants, traps, vehicles, magic items and creation crystals, with catchphrases, abilities, NFC scanning on Android and Camera Scan (photo identification) on iPhone.
 - [Skylanders cards checklist](https://www.jensen-innovation.com/portaldex/skylanders-cards/): Skylanders card checklist in the PortalDex app: 1,238 cards — Topps Giants, SWAP Force and Trap Team trading cards, Skylanders Battlecast cards and the cards packed with every figure.
 - [Amiibo collection tracker](https://www.jensen-innovation.com/portaldex/amiibo/): Track your amiibo collection with PortalDex: 281 amiibo across every series, with release dates, series and format, completion stats and an indicative price guide.
 - [Disney infinity collection tracker](https://www.jensen-innovation.com/portaldex/disney-infinity/): Track your Disney Infinity collection with PortalDex: 324 items across 1.0, 2.0 and 3.0 — figures, play set pieces, 181 power discs and toy box games.

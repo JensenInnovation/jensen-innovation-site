@@ -4,10 +4,13 @@ PortalDex is an iPhone, Android and Windows app by Jensen Innovation (Klaus Jens
 
 ## Frequently asked questions
 **What is PortalDex?** PortalDex is an iPhone, Android and Windows app for toys-to-life collectors. It tracks Skylanders figures, Skylanders cards, amiibo, Disney Infinity and LEGO Dimensions in one app.
+**Is PortalDex free?** Yes. PortalDex is free on the App Store, Google Play and the Microsoft Store, with no ads and no subscription. On iPhone, Camera Scan is an optional one-time in-app purchase after 10 free scans; everything else, including NFC scanning on Android, is free.
+**Can PortalDex scan my figures?** Yes. On Android, hold a figure against the back of your phone and PortalDex reads its NFC chip to identify and add it — this works for Skylanders, amiibo, Disney Infinity and LEGO Dimensions on phones that support it, and is free. On iPhone, Camera Scan identifies a Skylanders figure from a photo you take or pick from your library, fully on the device.
 **Does PortalDex need an account or internet?** No. It works fully offline with no account, no ads and no tracking. Your collection stays on your device.
 **Which languages does PortalDex support?** English, German, French, Spanish, Italian, Dutch, Polish, Portuguese, Japanese, Korean and Chinese (Simplified and Traditional).
 **Does PortalDex show what my figures are worth?** It includes an indicative, community-maintained price guide with loose and boxed values in 16 currencies.
-**Can I export my collection?** Yes, as CSV or PDF — useful for backups, insurance and trading.
+**Can I export my collection?** Yes. Export your collection as CSV or PDF for backups, insurance and trading, and import a PortalDex CSV to restore it or move it to a new phone.
+**What else does PortalDex do?** Completion stats by game, set, element or series and a missing list; an indicative price guide (loose and boxed, 16 currencies) and the total value of each deck; filters by game, set, element, rarity or type; duplicates and quantities, loose or in box; separate decks; wishlist; personal notes; quick eBay and Amazon searches; and contributing photos from the app.
 **Is PortalDex official?** No. It is an independent fan app by Jensen Innovation and is not affiliated with Activision, Nintendo, Disney, the LEGO Group or Topps.
 
 ## Skylanders collection tracker
@@ -20,10 +23,11 @@ PortalDex has a complete checklist of Skylanders figures from all six games, so 
 - Each figure's About page shows its element, game, catchphrase, attacks, Soul Gem and Wow Pow abilities, upgrade paths and tips for telling variants apart.
 - SWAP Force swappers are tracked as one figure; Imaginators Senseis show their battle class; SuperChargers vehicles show land, sea or sky.
 - Android: hold a figure against your phone to identify it with NFC (phones with a MIFARE Classic–capable NFC chip).
+- iPhone: Camera Scan identifies a figure from a photo or a picture in your library, on the device (10 free scans, then an optional one-time purchase).
 - Completion by game and element, missing list, duplicates, wishlist, notes and an indicative price guide.
 
 **Is there an app to track my Skylanders collection?** Yes. PortalDex is an iPhone, Android and Windows app with a complete Skylanders checklist for all six games. You mark what you own and it shows your completion and what is missing.
-**Can I scan Skylanders figures with my phone?** On Android, yes: PortalDex reads Skylanders figures with NFC on phones whose NFC chip supports MIFARE Classic. Not every phone does; on those phones you add figures manually. On iPhone and Windows you add figures manually.
+**Can I scan Skylanders figures with my phone?** Yes. On Android, PortalDex reads Skylanders figures with NFC on phones whose NFC chip supports MIFARE Classic (not every phone does). On iPhone, Camera Scan identifies a Skylanders figure from a photo — taken with the camera or picked from your library — fully on the device: 10 free scans, then an optional one-time in-app purchase. On Windows you add figures manually.
 **Does PortalDex include variants like Legendary and Eon's Elite?** Yes — Legendary, Eon's Elite, LightCore, Dark, Series 2/3 reposes, chase and event variants are separate entries, so you can track each one.
 
 ## Skylanders cards checklist

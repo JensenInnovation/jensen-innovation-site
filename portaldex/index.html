@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PortalDex — Skylanders, amiibo, Disney Infinity &amp; LEGO Dimensions collection tracker</title>
-  <meta name="description" content="PortalDex is an offline collection tracker for Skylanders figures and cards, amiibo, Disney Infinity and LEGO Dimensions. Full catalogs, figure details, price guide, wishlist and completion stats. iPhone, Android and Windows.">
+  <meta name="description" content="PortalDex is an offline collection tracker for Skylanders figures and cards, amiibo, Disney Infinity and LEGO Dimensions. Full catalogs, figure details, price guide, wishlist, completion stats, NFC scanning on Android and Camera Scan on iPhone. iPhone, Android and Windows.">
   <link rel="canonical" href="https://www.jensen-innovation.com/portaldex/">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/portaldex-icon-256.png">
@@ -25,7 +25,7 @@
     "name": "PortalDex",
     "url": "https://www.jensen-innovation.com/portaldex/",
     "image": "https://www.jensen-innovation.com/assets/portaldex-icon-512.png",
-    "description": "Offline collection tracker for Skylanders figures and cards, amiibo, Disney Infinity and LEGO Dimensions: full catalogs, figure details, price guide, wishlist and completion stats.",
+    "description": "Offline collection tracker for Skylanders figures and cards, amiibo, Disney Infinity and LEGO Dimensions: full catalogs, figure details, price guide, collection value, wishlist and completion stats, with NFC figure scanning on Android and photo identification (Camera Scan) on iPhone.",
     "applicationCategory": "UtilitiesApplication",
     "featureList": [
       "Skylanders collection tracker for all six games (588 entries incl. variants, traps, vehicles)",
@@ -34,13 +34,21 @@
       "Disney Infinity tracker: figures, play sets, power discs, toy box games",
       "LEGO Dimensions tracker: characters, vehicles, gadgets, packs",
       "Figure details: abilities, catchphrases, upgrade paths, variant tips",
-      "Completion stats and missing list",
-      "Indicative price guide in 16 currencies",
-      "NFC figure scanning on Android",
-      "CSV and PDF export",
-      "Works offline, no account, 12 languages"
+      "Completion stats by game, set, element or series, and a missing list (what you own and what you still need)",
+      "Indicative price guide in 16 currencies, loose and boxed values",
+      "Total collection value per deck and across all decks",
+      "NFC figure scanning on Android for Skylanders, amiibo, Disney Infinity and LEGO Dimensions",
+      "Camera Scan on iPhone: identify a Skylanders figure from a photo or a picture in your library (on-device; 10 free scans, then an optional one-time purchase)",
+      "Filter and search by game, set, element, rarity or type; chase variants tagged",
+      "Duplicates and quantities, loose or in box",
+      "Separate decks (collections), wishlist and personal notes",
+      "CSV and PDF export, CSV import to restore or move a collection",
+      "Search eBay and Amazon for any figure",
+      "Contribute figure and card photos from the app",
+      "Works offline, no account, no ads, 12 languages",
+      "iPhone, Android and Windows"
     ],
-    "keywords": "Skylanders collection tracker, Skylanders checklist, Skylanders cards, Topps Skylanders, Skylanders Battlecast, amiibo tracker, Disney Infinity tracker, LEGO Dimensions tracker, toys-to-life",
+    "keywords": "Skylanders collection tracker, Skylanders checklist, Skylanders cards, Topps Skylanders, Skylanders Battlecast, amiibo tracker, Disney Infinity tracker, LEGO Dimensions tracker, Skylanders scanner app, identify Skylanders figure, NFC figure scanner, amiibo NFC, Skylanders value, Skylanders price guide, toys-to-life",
     "operatingSystem": "iOS, Android, Windows",
     "screenshot": [
       "https://www.jensen-innovation.com/assets/screens/dashboard.jpg",
@@ -72,6 +80,22 @@
     },
     {
       "@type": "Question",
+      "name": "Is PortalDex free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PortalDex is free on the App Store, Google Play and the Microsoft Store, with no ads and no subscription. On iPhone, Camera Scan is an optional one-time in-app purchase after 10 free scans; everything else, including NFC scanning on Android, is free."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can PortalDex scan my figures?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. On Android, hold a figure against the back of your phone and PortalDex reads its NFC chip to identify and add it — this works for Skylanders, amiibo, Disney Infinity and LEGO Dimensions on phones that support it, and is free. On iPhone, Camera Scan identifies a Skylanders figure from a photo you take or pick from your library, fully on the device."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Does PortalDex need an account or internet?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -99,7 +123,7 @@
       "name": "Can I export my collection?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, as CSV or PDF — useful for backups, insurance and trading."
+        "text": "Yes. Export your collection as CSV or PDF for backups, insurance and trading, and import a PortalDex CSV to restore it or move it to a new phone."
       }
     },
     {
@@ -161,8 +185,12 @@
         <div class="card feature"><h3><span aria-hidden="true">📖</span> Figure details</h3><p>Release info, packs and sets, abilities, upgrade paths and catchphrases, tips for telling variants apart, and links to related items.</p></div>
         <div class="card feature"><h3><span aria-hidden="true">📊</span> Completion stats</h3><p>Progress by game, set, element or series; one tap shows everything you're still missing.</p></div>
         <div class="card feature"><h3><span aria-hidden="true">💰</span> Price guide</h3><p>Indicative, community-maintained loose and boxed values in 16 currencies.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">📲</span> NFC scanning (Android)</h3><p>Hold a figure against your phone to identify and add it, on phones that support it.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">🧰</span> Collector tools</h3><p>Duplicates, separate decks, wishlist, personal notes, CSV and PDF export.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">📲</span> NFC scanning (Android)</h3><p>Hold a figure against your phone to identify and add it — Skylanders, amiibo, Disney Infinity and LEGO Dimensions, on phones that support it. Free.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">📷</span> Camera Scan (iPhone)</h3><p>Take a photo of a Skylanders figure, or pick one from your library, and PortalDex shows the top matches to confirm. Runs on your iPhone; photos are never uploaded. 10 free scans, then an optional one-time purchase.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🧮</span> Collection value</h3><p>A rough total value of each deck and of everything you own, from the price guide.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🔎</span> Browse and filter</h3><p>Search and filter by game, set, element, rarity or type, with chase and collector variants tagged.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🧰</span> Collector tools</h3><p>Duplicates and quantities, loose or in box, separate decks, wishlist, personal notes, and quick eBay and Amazon searches.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">💾</span> Export and import</h3><p>CSV and PDF export for backups, insurance and trading; import a CSV to restore your collection or move it to a new phone.</p></div>
         <div class="card feature"><h3><span aria-hidden="true">🌍</span> 12 languages</h3><p>English, German, French, Spanish, Italian, Dutch, Polish, Portuguese, Japanese, Korean and Chinese (Simplified and Traditional).</p></div>
         <div class="card feature"><h3><span aria-hidden="true">🔒</span> Offline and private</h3><p>No account, no ads, no tracking. Your collection stays on your device.</p></div>
       </div>
@@ -171,7 +199,9 @@
       <h3>What is PortalDex?</h3>
       <p>PortalDex is an iPhone, Android and Windows app for toys-to-life collectors. It tracks Skylanders figures, Skylanders cards, amiibo, Disney Infinity and LEGO Dimensions in one app.</p>
       <h3>Is PortalDex free?</h3>
-      <p>Yes. PortalDex is free on the App Store, Google Play and the Microsoft Store, with no subscription.</p>
+      <p>Yes. PortalDex is free on the App Store, Google Play and the Microsoft Store, with no ads and no subscription. On iPhone, Camera Scan is an optional one-time in-app purchase after 10 free scans; everything else, including NFC scanning on Android, is free.</p>
+      <h3>Can PortalDex scan my figures?</h3>
+      <p>Yes. On Android, hold a figure against the back of your phone and PortalDex reads its NFC chip to identify and add it — this works for Skylanders, amiibo, Disney Infinity and LEGO Dimensions on phones that support it, and is free. On iPhone, Camera Scan identifies a Skylanders figure from a photo you take or pick from your library, fully on the device.</p>
       <h3>Does PortalDex need an account or internet?</h3>
       <p>No. It works fully offline with no account, no ads and no tracking. Your collection stays on your device.</p>
       <h3>Which languages does PortalDex support?</h3>
@@ -179,7 +209,7 @@
       <h3>Does PortalDex show what my figures are worth?</h3>
       <p>It includes an indicative, community-maintained price guide with loose and boxed values in 16 currencies.</p>
       <h3>Can I export my collection?</h3>
-      <p>Yes, as CSV or PDF — useful for backups, insurance and trading.</p>
+      <p>Yes. Export your collection as CSV or PDF for backups, insurance and trading, and import a PortalDex CSV to restore it or move it to a new phone.</p>
       <h3>Is PortalDex official?</h3>
       <p>No. It is an independent fan app by Jensen Innovation and is not affiliated with Activision, Nintendo, Disney, the LEGO Group or Topps.</p>
 
