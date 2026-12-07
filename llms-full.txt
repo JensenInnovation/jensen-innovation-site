@@ -79,10 +79,12 @@ PortalDex tracks every LEGO Dimensions character, vehicle and gadget and tells y
 
 # DahliaDex — complete description
 
-DahliaDex is a dahlia variety identifier by Jensen Innovation. Available now on Google Play (https://play.google.com/store/apps/details?id=com.dahliadex.app); the iPhone version is in App Store review (coming soon: https://apps.apple.com/app/id6832678904). A camera scan names the most likely dahlia cultivars on the device, offline. It also has a catalog of over 1,800 varieties, a Wishlist, and My Garden, a season journal (planting, first bloom, lifting, storage, season report) with tips and reminders from your local frost dates. My Garden is free. No account, no ads, no tracking; 13 languages including Danish, Swedish, Norwegian and Finnish. 10 free scans, then a one-time $9.99 unlock.
+DahliaDex is a free dahlia app for growers by Jensen Innovation, on Google Play (https://play.google.com/store/apps/details?id=com.dahliadex.app) and the App Store for iPhone (https://apps.apple.com/app/id6832678904). It has a catalog of over 1,800 dahlia varieties with photos (search by name; filter by flower form, color, bloom size; sort by most popular), and My Garden: the dahlias you grow with your own photos, notes, place and star ratings, a garden journal (planted, sprouted, pinched, fed, treated, problem, first bloom, lifted, divided, stored, storage check, lost, gave away, season review), a tuber storage tracker (how many, where, last checked), sharing surplus tubers for swaps, a season report, a shareable Wishlist, and own varieties and seedlings with seed and pollen parents for breeders. A care guide of 24 articles and a problem finder (pests, diseases, no flowers) is timed to your own frost dates in both hemispheres, with optional reminders for planting, lifting and storage. Backup and restore to one file. Camera identification is in development and not in the current versions. Free, no in-app purchases; no account, no ads, no tracking; works offline; 13 languages including Danish, Swedish, Norwegian and Finnish.
 
-**Can an app tell dahlia varieties apart?** Often, but not always: many dahlias look alike and color changes with weather. DahliaDex shows its three best guesses with reference photos and says when it is not sure.
-**Does DahliaDex need internet or an account?** No. Scanning and everything else works offline on the phone, with no account.
+**Can DahliaDex identify a dahlia from a photo?** Not yet. Camera identification is in development; until then, filter the catalog by flower form, color and bloom size.
+**Can I track dahlia tubers in winter storage?** Yes. DahliaDex lists stored tubers by variety with how many and where, logs storage checks and lost tubers, and can share surplus tubers for swaps.
+**Does the guide work in Australia and New Zealand?** Yes. It uses your own frost dates, so it works in both hemispheres.
+**Does DahliaDex need internet or an account?** No. Everything works offline on the phone, with no account.
 **How can I help?** Share a photo of a variety you grow from the app, or email it with the variety name to dahlia@jensen-innovation.com. Approved photos are credited.
 Page: https://www.jensen-innovation.com/dahliadex/ · Privacy: https://www.jensen-innovation.com/dahliadex/privacy/
 
@@ -91,9 +93,9 @@ PortalDex is an independent fan app and is not affiliated with, endorsed by or l
 
 # PeonyDex — complete description
 
-PeonyDex is a peony variety catalog and garden journal by Jensen Innovation, coming soon to iPhone. It lists more than 2,000 peony varieties (herbaceous, tree peonies, Itoh hybrids and wild species) with flower form, colour, bloom season and fragrance, and has My Garden, a season journal (planting, first bloom, dividing, season report), a Wishlist and an 18-article growing guide with reminders timed to your local frost dates. Camera identification is planned but not in the first version. Free; no account, no ads, no tracking; 13 languages including Danish, Swedish, Norwegian and Finnish.
+PeonyDex is a peony variety catalog and garden journal by Jensen Innovation, on the App Store for iPhone (https://apps.apple.com/app/id6840466784) and Google Play (https://play.google.com/store/apps/details?id=com.peonydex.app). It lists more than 2,000 peony varieties (herbaceous, tree peonies, Itoh hybrids and wild species) with flower form, colour, bloom season and fragrance, and has My Garden, a season journal (planting, first bloom, dividing, season report), a Wishlist and an 18-article growing guide with reminders timed to your local frost dates. Camera identification is planned and not in the current versions. Free; no account, no ads, no tracking; 13 languages including Danish, Swedish, Norwegian and Finnish.
 
-**Can PeonyDex identify a peony from a photo?** Not yet. The first version is a catalog, journal and guide; camera identification follows once enough photos of each variety are collected. Until then, filter by plant group, flower form, colour and season.
+**Can PeonyDex identify a peony from a photo?** Not yet. PeonyDex is a catalog, journal and guide for now; camera identification follows once enough photos of each variety are collected. Until then, filter by plant group, flower form, colour and season.
 **Does PeonyDex need internet or an account?** No. Everything works offline on the phone, with no account.
 **How can I help?** Share a photo of a variety you grow from the app, or email it with the variety name to peony@jensen-innovation.com. Approved photos are credited.
 
