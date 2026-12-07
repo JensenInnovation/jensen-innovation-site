@@ -23,19 +23,91 @@
     "applicationCategory": "LifestyleApplication",
     "operatingSystem": "Android, iOS",
     "sameAs": ["https://play.google.com/store/apps/details?id=com.peonydex.app", "https://apps.apple.com/app/id6840466784"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
     "featureList": [
-      "Catalog of more than 2,000 peony varieties: herbaceous, tree, Itoh and wild species",
-      "Filter by plant group, flower form (single, Japanese, anemone, semi-double, bomb, double) and colour",
+      "Catalog of more than 2,000 peony varieties from more than 190 nurseries and peony farms: herbaceous, tree, Itoh (intersectional) and wild species",
+      "Search by name and filter by plant group, flower form (single, Japanese, anemone, semi-double, bomb, double), colour and bloom season",
+      "Sort by name, by popularity (how many nurseries sell a variety) or photos first; A–Z groups and the newest photos at the top",
       "Bloom season, fragrance and the other names a variety is sold under",
-      "My Garden season journal: planting, first bloom, dividing, with a season report",
-      "Growing guide with 18 articles and reminders timed to your local frost dates",
-      "Wishlist",
-      "No account, no ads, no tracking",
-      "13 languages including Danish, Swedish, Norwegian and Finnish"
+      "My Garden plant collection: your peonies with photos, beds, notes, star ratings and a dated journal (planted, first shoots, first bloom, divided)",
+      "Season report of your garden, sorted by first to bloom, best rated or by place",
+      "Add your own varieties and seedlings, with seedling number, seed parent and pollen parent, for peony breeders and hybridizers",
+      "Wishlist for the next order, shareable as a list",
+      "Growing guide with 18 articles: planting depth, dividing, supports, cutting for the vase, botrytis and why a peony won't flower",
+      "Care reminders and seasonal hints timed to your local frost dates, for the northern and southern hemisphere",
+      "Problem finder: no flowers, black buds, flopping stems, leaf spots, powdery mildew, ants or holes; see the likely causes, most common first",
+      "Backup of your garden, photos and wishlist to a file you keep, and export as a spreadsheet (CSV)",
+      "Report a mistake or share a photo from the app",
+      "Free: no subscription, no account, no ads, no tracking; works offline",
+      "13 languages: English, German, French, Spanish, Italian, Dutch, Portuguese, Polish, Japanese, Danish, Swedish, Norwegian and Finnish"
     ],
     "keywords": "peony app, peony varieties, peony cultivar, Itoh peony, tree peony, pæon, pion, pioni, Pfingstrose",
     "author": { "@type": "Organization", "name": "Jensen Innovation", "url": "https://www.jensen-innovation.com/" }
   }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can PeonyDex identify a peony from a photo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. Camera identification, as in our DahliaDex app for dahlias, needs many photos of every variety, and we are collecting them now. Until then, filter the catalog by group, form, colour and season to narrow down an unlabelled peony."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The catalog, My Garden, the guide, the reminders and the Wishlist are free. There is no subscription and no ads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does PeonyDex need internet or an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything works offline on your phone, with no account."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is it available?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Now, on the App Store for iPhone and on Google Play for Android."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work in Australia, New Zealand and the southern hemisphere?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Choose your country or hemisphere and set your frost dates; the guide, reminders and seasonal hints follow your own seasons, so there are no northern-hemisphere months to translate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I record my own seedlings and crosses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Add your own varieties and seedlings with a seedling number, seed parent and pollen parent, and keep a journal and photos for each, just like the catalog varieties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I move my garden to a new phone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Back up your garden, journal, photos, wishlist and own varieties to one file and restore it on the new phone. You can also export your garden as a spreadsheet (CSV)."
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -70,12 +142,16 @@
 
       <h2>Features</h2>
       <div class="grid">
-        <div class="card feature"><h3><span aria-hidden="true">🌸</span> Variety catalog</h3><p>More than 2,000 peonies sold by nurseries and peony farms: herbaceous, tree peonies, Itoh (intersectional) hybrids and wild species. Filter by plant group, flower form and colour.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">🔎</span> The details that matter</h3><p>Flower form from single to bomb and double, colour, bloom season and fragrance, and the other names a variety is sold under.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">🌱</span> My Garden</h3><p>A journal for the peonies you grow: where you planted them, the first shoots and the first bloom with a photo, when you divided them, and a report of your season. Peonies live for decades; your notes do too.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">📖</span> Growing guide</h3><p>18 articles on planting depth, dividing, supports, cutting for the vase, grey mould and why a peony won't flower, timed to your local frost dates, with reminders.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">⭐</span> Wishlist</h3><p>Keep the peonies you want for autumn planting.</p></div>
-        <div class="card feature"><h3><span aria-hidden="true">🔒</span> Offline and private</h3><p>No account, no ads, no tracking. Your garden and photos stay on your phone.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🌸</span> Variety catalog</h3><p>More than 2,000 peonies sold by more than 190 nurseries and peony farms: herbaceous, tree peonies, Itoh (intersectional) hybrids and wild species. Search by name, filter by plant group, flower form, colour and bloom season, and sort by name, popularity or photos first. The newest photos are shown at the top.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🔎</span> The details that matter</h3><p>Flower form from single to bomb and double, colour, bloom season and fragrance, how many nurseries sell it, and the other names a variety is sold under.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🌱</span> My Garden</h3><p>Your peony collection with photos, beds, notes and star ratings, and a dated journal: planted, first shoots, first bloom, divided. A season report shows what bloomed first and what did best. Peonies live for decades; your notes do too.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🧬</span> Your own varieties and seedlings</h3><p>A variety missing? Add it, and PeonyDex links it when an update adds it to the catalog. Breeders can record seedlings with a seedling number, seed parent and pollen parent.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">📖</span> Growing guide</h3><p>18 articles on planting depth, dividing, supports, cutting for the vase, grey mould (botrytis) and why a peony won't flower.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">📅</span> Reminders for your frost dates</h3><p>Care reminders and seasonal hints timed to your own frost dates, in the northern or southern hemisphere. No location permission needed.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🩺</span> Problem finder</h3><p>No flowers, buds that turn black, stems that flop, spots on the leaves, ants on the buds? Pick the symptom and see the likely causes, most common first.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">⭐</span> Wishlist</h3><p>Keep the peonies you want for the next order, and share the list.</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">💾</span> Backup</h3><p>Save your garden, journal, photos, wishlist and own varieties to one backup file you keep, and restore it on a new phone. Or export your garden as a spreadsheet (CSV).</p></div>
+        <div class="card feature"><h3><span aria-hidden="true">🔒</span> Free, offline and private</h3><p>No subscription, no account, no ads, no tracking. Your garden and photos stay on your phone.</p></div>
         <div class="card feature"><h3><span aria-hidden="true">🌍</span> 13 languages</h3><p>English, German, French, Spanish, Italian, Dutch, Portuguese, Polish, Japanese, Danish, Swedish, Norwegian and Finnish.</p></div>
       </div>
 
@@ -83,11 +159,18 @@
       <h3>Can PeonyDex identify a peony from a photo?</h3>
       <p>Not yet. Camera identification, as in our <a href="/dahliadex/">DahliaDex</a> app for dahlias, needs many photos of every variety, and we are collecting them now. Until then, filter the catalog by group, form, colour and season to narrow down an unlabelled peony.</p>
       <h3>What does it cost?</h3>
-      <p>The catalog, My Garden, the guide and the Wishlist are free.</p>
+      <p>The catalog, My Garden, the guide, the reminders and the Wishlist are free. There is no subscription and no ads.</p>
       <h3>Does PeonyDex need internet or an account?</h3>
       <p>No. Everything works offline on your phone, with no account.</p>
       <h3>When is it available?</h3>
       <p>Now, on the <a href="https://apps.apple.com/app/id6840466784">App Store</a> for iPhone and on <a href="https://play.google.com/store/apps/details?id=com.peonydex.app">Google Play</a> for Android.</p>
+
+      <h3>Does it work in Australia, New Zealand and the southern hemisphere?</h3>
+      <p>Yes. Choose your country or hemisphere and set your frost dates; the guide, reminders and seasonal hints follow your own seasons, so there are no northern-hemisphere months to translate.</p>
+      <h3>Can I record my own seedlings and crosses?</h3>
+      <p>Yes. Add your own varieties and seedlings with a seedling number, seed parent and pollen parent, and keep a journal and photos for each, just like the catalog varieties.</p>
+      <h3>Can I move my garden to a new phone?</h3>
+      <p>Yes. Back up your garden, journal, photos, wishlist and own varieties to one file and restore it on the new phone. You can also export your garden as a spreadsheet (CSV).</p>
 
       <h2>Help with photos</h2>
       <p>Most peony varieties still have no good photo we may show. In the app you can share a photo of a variety you grow; approved photos are credited to you and will teach the coming camera identification. You can also email photos to <a href="mailto:peony@jensen-innovation.com">peony@jensen-innovation.com</a> with the variety name.</p>
