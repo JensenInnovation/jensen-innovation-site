@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="TulipDex icon">
+  <rect width="1024" height="1024" rx="224" fill="#263c2c"/>
+  <line x1="512" y1="560" x2="512" y2="900" stroke="#78aa5a" stroke-width="26"/>
+  <polygon points="500,900 330,600 300,470 420,640 512,860" fill="#609650"/>
+  <polygon points="524,900 700,650 760,520 640,680 512,860" fill="#6ea558"/>
+  <polygon points="330,270 380,520 512,600 512,330" fill="#c42834"/>
+  <polygon points="694,270 644,520 512,600 512,330" fill="#c42834"/>
+  <ellipse cx="512" cy="470" rx="152" ry="140" fill="#d6343e"/>
+  <polygon points="512,160 600,290 640,470 512,600 384,470 424,290" fill="#e8484c"/>
+  <polygon points="330,250 410,330 430,470 380,520" fill="#de3a42"/>
+  <polygon points="694,250 614,330 594,470 644,520" fill="#de3a42"/>
+  <polygon points="512,200 540,300 548,470 512,560 492,460 496,300" fill="#f46e68"/>
+</svg>
