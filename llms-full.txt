@@ -103,3 +103,13 @@ PeonyDex is a peony variety catalog and garden journal by Jensen Innovation, on 
 **Does PeonyDex need internet or an account?** No. Everything works offline on the phone, with no account.
 **How can I help?** Share a photo of a variety you grow from the app, or email it with the variety name to peony@jensen-innovation.com. Approved photos are credited.
 
+# TulipDex — complete description
+
+TulipDex is a tulip variety catalog and garden journal by Jensen Innovation, coming to the App Store for iPhone and Google Play for Android in spring 2027. It lists nearly 1,400 tulip varieties sold by 180 bulb growers and garden shops (Triumph, Darwin hybrids, single and double early and late, lily-flowered, fringed, parrot, Viridiflora and botanical tulips) with flower shape, colour, height, flowering time, fragrance and other names, and has My Garden (photos, beds, notes, star ratings and a dated journal: planted, sprouted, first bloom, lifted, stored, with a season report), own varieties, a Wishlist, a 16-article growing guide with a problem finder, and reminders timed to your own frost dates in both hemispheres (with a chilling reminder for gardens without frost). Backup and restore to one file and CSV export. Camera identification is planned and not in the first version. Free; no account, no ads, no tracking; works offline; 13 languages including Danish, Swedish, Norwegian and Finnish.
+
+**Can TulipDex identify a tulip from a photo?** Not yet. Camera identification needs many photos of every variety, and they are being collected now. Until then, filter the catalog by group, shape, colour and flowering time.
+**When is it available?** TulipDex is coming to the App Store for iPhone and Google Play for Android in spring 2027.
+**Does it work where winters are mild?** Yes. Set your country or hemisphere and frost dates; in gardens without real frost the guide and reminders say when to chill the bulbs before planting.
+**Does TulipDex need internet or an account?** No. Everything works offline on the phone, with no account.
+**How can I help?** Share a photo of a variety you grow from the app, or email it with the variety name to tulip@jensen-innovation.com. Approved photos are credited.
+Page: https://www.jensen-innovation.com/tulipdex/ · Privacy: https://www.jensen-innovation.com/tulipdex/privacy/

@@ -1,6 +1,6 @@
 # Jensen Innovation
 
-> Jensen Innovation makes small, offline-first apps by Klaus Jensen (Denmark): PortalDex, DahliaDex (on Google Play and the App Store) and PeonyDex (on Google Play and the App Store). PortalDex is a collection tracker for toys-to-life collectors on iPhone, Android and Windows.
+> Jensen Innovation makes small, offline-first apps by Klaus Jensen (Denmark): PortalDex, DahliaDex (on Google Play and the App Store), PeonyDex (on Google Play and the App Store) and TulipDex (coming to the App Store and Google Play in spring 2027). PortalDex is a collection tracker for toys-to-life collectors on iPhone, Android and Windows.
 
 PortalDex tracks five collections in one app: Skylanders figures, Skylanders cards, amiibo, Disney Infinity and LEGO Dimensions. Android identifies figures by NFC (Skylanders, amiibo, Disney Infinity, LEGO Dimensions; free); iPhone has Camera Scan to identify a Skylanders figure from a photo (10 free scans, then an optional one-time purchase). It also has an indicative price guide in 16 currencies, collection value, completion stats and missing list, wishlist, duplicates, separate decks, notes, CSV/PDF export and CSV import. It works offline with no account, no ads and no tracking, in 12 languages.
 
@@ -33,3 +33,9 @@ PeonyDex is a peony variety catalog and garden journal by Jensen Innovation, on 
 - [Google Play](https://play.google.com/store/apps/details?id=com.peonydex.app)
 - [PeonyDex privacy policy](https://www.jensen-innovation.com/peonydex/privacy/)
 - Photo contributions and contact: peony@jensen-innovation.com
+
+## TulipDex
+TulipDex is a tulip variety catalog and garden journal by Jensen Innovation, coming to the App Store for iPhone and Google Play for Android in spring 2027. It lists nearly 1,400 tulip varieties sold by 180 bulb growers and garden shops (Triumph, Darwin hybrids, single and double early and late, lily-flowered, fringed, parrot, Viridiflora and botanical tulips) with flower shape, colour, height, flowering time, fragrance and other names, and has My Garden (photos, beds, notes, star ratings and a dated journal: planted, sprouted, first bloom, lifted, stored, with a season report), own varieties, a Wishlist, a 16-article growing guide with a problem finder, and reminders timed to your own frost dates in both hemispheres (with a chilling reminder for gardens without frost). Backup and restore to one file and CSV export. Camera identification is planned and not in the first version. Free; no account, no ads, no tracking; works offline; 13 languages including Danish, Swedish, Norwegian and Finnish.
+- [TulipDex app page](https://www.jensen-innovation.com/tulipdex/)
+- [TulipDex privacy policy](https://www.jensen-innovation.com/tulipdex/privacy/)
+- Photo contributions and contact: tulip@jensen-innovation.com
