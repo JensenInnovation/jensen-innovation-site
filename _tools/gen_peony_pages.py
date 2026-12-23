@@ -99,7 +99,7 @@ def page(d):
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/">Jensen Innovation</a>
-      <nav><a href="/portaldex/">PortalDex</a><a href="/dahliadex/{d['path']}/">DahliaDex</a><a href="/peonydex/{d['path']}/">PeonyDex</a><a href="/tulipdex/{d['path']}/">TulipDex</a><a href="/peonydex/privacy/">{esc(d['privacy'])}</a></nav>
+      <nav><a href="/portaldex/">PortalDex</a><a href="/dahliadex/{d['path']}/">DahliaDex</a><a href="/peonydex/{d['path']}/">PeonyDex</a><a href="/tulipdex/{d['path']}/">TulipDex</a><a href="/rosedex/{d['path']}/">RoseDex</a><a href="/peonydex/privacy/">{esc(d['privacy'])}</a></nav>
     </div>
   </header>
 
